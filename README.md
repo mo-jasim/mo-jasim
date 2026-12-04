@@ -1,65 +1,31 @@
-<div align="center">
-  <h1>Mohammad Jasim</h1>
-  <p><strong>DevOps & Cloud Engineer</strong></p>
-  <p>AWS • Kubernetes • Terraform • CI/CD • GitOps</p>
-
-  <p>
-    <a href="https://www.mojasim.com"><img src="https://img.shields.io/badge/Portfolio-www.mojasim.com-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/mohammad-jasim23/"><img src="https://img.shields.io/badge/LinkedIn-mohammad--jasim23-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://github.com/mo-jasim"><img src="https://img.shields.io/badge/GitHub-mo--jasim-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  </p>
-</div>
-
----
-
-### About Me
-
-DevOps & Cloud Engineer with experience in AWS configuration through Terraform and Kubernetes (EKS). And configured CI/CD and GitOps processes via GitHub Actions and ArgoCD and reduced deployment times by 80% and in Docker container size up to 90% through multiple stages build processes, and built observable monitoring systems with Prometheus and Grafana.
-
----
-
-### Core Technical Skills
-
-**Cloud & Infrastructure**
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white" alt="DigitalOcean" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Mohammad Jasim, DevOps and Cloud Engineer">
 </p>
 
-**Containers & Orchestration**
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/AWS_EKS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS EKS" />
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" alt="Helm" />
+<p align="center">
+  <a href="mailto:mojasim.tech@gmail.com"><img src="assets/open-to-work.svg" width="70%" alt="Open to work: DevOps, Cloud, SRE and Platform Engineer roles"></a>
 </p>
 
-**CI/CD & GitOps**
-<p>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI" />
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
-  <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="Argo CD" />
+<p align="center">
+  <a href="https://www.mojasim.com"><img src="https://img.shields.io/badge/Portfolio-mojasim.com-ff9900?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/mohammad-jasim23"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
+  <a href="mailto:mojasim.tech@gmail.com"><img src="https://img.shields.io/badge/Hire%20me-Email-3fb950?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-**Observability & Systems**
-<p>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<p align="center"><img src="assets/impact.svg" width="100%" alt="What I've built and run in production"></p>
+
+<p align="center"><img src="assets/pipeline.svg" width="100%" alt="How I ship to production"></p>
+
+<p align="center"><img src="assets/projects.svg" width="100%" alt="Featured projects"></p>
+
+<p align="center">
+  <a href="https://github.com/mo-jasim/Pizza-Store-Deployment"><b>Pizza-App →</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/mo-jasim/Health-Care-Plateform"><b>Healthcare Platform →</b></a>
 </p>
 
----
+<p align="center"><img src="assets/stack.svg" width="100%" alt="Tech stack"></p>
 
-### Featured DevOps Projects
-- **[Pizza-App (7-tier Microservices Architecture)](https://github.com/mo-jasim/Pizza-Store-Deployment)**  
-  - Provisioned secure AWS infrastructure via Terraform, designing custom VPCs with isolated public and private subnets.
-  - Enforced cloud security with NAT Gateways and AWS ALBs to restrict direct internet access to private microservices.
-  - Deployed the 7-tier architecture onto AWS EKS with strict resource limits, maintaining 100% node stability.
-  - Configured robust cloud observability with Prometheus and Grafana for proactive node and pod health monitoring.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mo-jasim&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub stats">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mo-jasim&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub streak">
+</p>
