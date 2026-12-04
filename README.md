@@ -92,7 +92,7 @@ Code goes from `git push` through build, tests and security gates, into Amazon E
 
 <p align="center">
   <a href="https://www.mojasim.com"><img src="assets/icons/website.svg" width="48" alt="Website"></a>&nbsp;&nbsp;
-  <a href="mailto:mojasim.tech@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" alt="Email"></a>&nbsp;&nbsp;
+  <a href="mailto:jasim@mojasim.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" alt="Email"></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/mohammad-jasim23"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn"></a>&nbsp;&nbsp;
   <a href="https://github.com/mo-jasim"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"></a>
 </p>
