@@ -81,14 +81,14 @@ Code goes from `git push` through build, tests and security gates, into Amazon E
   <sub><b>Also:</b> Amazon EKS · ECS · ECR · RDS · S3 · Lambda · Route 53 · CloudFront · CloudWatch · IAM · Amazon Bedrock · Helm · Argo CD · Trivy · Loki · AWS CodePipeline · CentOS</sub>
 </p>
 
-<!-- ## GitHub activity -->
+## GitHub activity
 
 <p align="center">
   <!-- <img src="https://github-readme-stats.vercel.app/api?username=mo-jasim&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub stats"> -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mo-jasim&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub streak">
 </p>
 
-<!-- ## Let's connect -->
+## Let's connect
 
 <p align="center">
   <a href="https://www.mojasim.com"><img src="assets/icons/website.svg" width="48" alt="Website"></a>&nbsp;&nbsp;
