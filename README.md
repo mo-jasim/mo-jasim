@@ -4,11 +4,6 @@
 
 <table>
   <tr>
-    <td width="32%" align="center" valign="middle">
-      <img src="https://images.weserv.nl/?url=cdn.mojasim.com/1766330828139-Mohammad-Jasim.jpg&w=360&h=360&fit=cover&a=attention&mask=circle&output=png" width="180" alt="Mohammad Jasim">
-      <h3>Mohammad Jasim</h3>
-      <sub>DevOps &amp; Cloud Engineer</sub>
-    </td>
     <td width="68%" valign="middle">
       <h3>About me</h3>
         <p>
@@ -32,7 +27,7 @@
 </table>
 
 <p align="center">
-  <a href="mailto:mojasim.tech@gmail.com"><img src="assets/open-to-work.svg" width="100%" alt="Open to work: DevOps, Cloud, SRE and Platform Engineer roles"></a>
+  <a href="mailto:jasim@mojasim.com"><img src="assets/open-to-work.svg" width="100%" alt="Open to work: DevOps, Cloud, SRE and Platform Engineer roles"></a>
 </p>
 
 ## What I do
@@ -101,5 +96,5 @@ Code goes from `git push` through build, tests and security gates, into Amazon E
 </p>
 
 <p align="center">
-  Hiring for DevOps or Cloud? Email me at <a href="mailto:jasim@mojasim.com">jasim@mojasim.com</a>.
+  Hiring for DevOps or Cloud, or need a project built? Email me at <a href="mailto:jasim@mojasim.com">jasim@mojasim.com</a>.
 </p>
