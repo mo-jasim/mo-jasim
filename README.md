@@ -4,6 +4,11 @@
 
 <table>
   <tr>
+    <td width="32%" align="center" valign="middle">
+      <img src="https://images.weserv.nl/?url=cdn.mojasim.com/1766330828139-Mohammad-Jasim.jpg&w=360&h=360&fit=cover&a=attention&mask=circle&output=png" width="180" alt="Mohammad Jasim">
+      <h3>Mohammad Jasim</h3>
+      <sub>DevOps &amp; Cloud Engineer</sub>
+    </td>
     <td width="68%" valign="middle">
       <h3>About me</h3>
         <p>
