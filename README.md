@@ -11,11 +11,14 @@
     </td>
     <td width="68%" valign="middle">
       <h3>About me</h3>
-      <p>
-        I'm a DevOps and Cloud Engineer who builds and runs production infrastructure on AWS.
-        I containerize applications, ship them through secure GitHub Actions pipelines to Amazon EKS,
-        provision infrastructure with reusable Terraform modules, and keep everything observable and cost-efficient.
-        Lately I've been building AI agents on Amazon Bedrock that read Kubernetes and pipeline logs to catch production issues early.
+        <p>
+          I'm a DevOps and Cloud Engineer. I help startups and growing teams run apps on AWS that stay up, deploy without manual work and don't waste money.
+          <br><br>
+          I build infrastructure with reusable Terraform modules, ship containers through secure GitHub Actions pipelines to Amazon EKS with Argo CD, and keep everything watched with Prometheus, Grafana and CloudWatch.
+          <br><br>
+          Recent results: cut dev compute hours by 73%, upgraded EKS from 1.30 to 1.32 with zero downtime across 7 microservices, and built an Amazon Bedrock agent that reads Kubernetes and pipeline logs to catch failures early.
+          <br><br>
+          Open to DevOps, Cloud, SRE and Platform roles, and to freelance projects.
       </p>
       <p>
         <img src="assets/icons/website.svg" width="20" align="center" alt="Website">&nbsp; <a href="https://www.mojasim.com">www.mojasim.com</a><br>
@@ -54,10 +57,10 @@ Code goes from `git push` through build, tests and security gates, into Amazon E
 
 <p align="center"><img src="assets/projects.svg" width="100%" alt="Featured projects"></p>
 
-| Project | What it is | Stack | Code |
-|---|---|---|---|
-| **Pizza-App** | Microservices on Amazon EKS with Kafka and Redis, Terraform-built infrastructure, GitHub Actions CI/CD with SAST and Trivy gates, and Infracost checks on Terraform changes | EKS · Helm · Kafka · Redis · Terraform · GitHub Actions | [View project](https://github.com/mo-jasim/Pizza-Store-Deployment) |
-| **Healthcare Platform** | Containerized application on AWS with images in ECR, deployed on EKS, security scans in the pipeline, CloudWatch monitoring and a CloudFront CDN | Docker · ECR · EKS · CloudWatch · CloudFront | [View project](https://github.com/mo-jasim/Health-Care-Plateform) |
+| Project                 | What it is                                                                                                                                                                  | Stack                                                   | Code                                                               |
+| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------------------ |
+| **Pizza-App**           | Microservices on Amazon EKS with Kafka and Redis, Terraform-built infrastructure, GitHub Actions CI/CD with SAST and Trivy gates, and Infracost checks on Terraform changes | EKS · Helm · Kafka · Redis · Terraform · GitHub Actions | [View project](https://github.com/mo-jasim/Pizza-Store-Deployment) |
+| **Healthcare Platform** | Containerized application on AWS with images in ECR, deployed on EKS, security scans in the pipeline, CloudWatch monitoring and a CloudFront CDN                            | Docker · ECR · EKS · CloudWatch · CloudFront            | [View project](https://github.com/mo-jasim/Health-Care-Plateform)  |
 
 ## Toolbelt
 
